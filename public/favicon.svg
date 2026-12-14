@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-labelledby="title desc">
+  <title id="title">Tarotify</title>
+  <desc id="desc">Selo lunar dourado da Tarotify</desc>
+  <rect width="64" height="64" rx="18" fill="#190D2D"/>
+  <circle cx="32" cy="32" r="21" fill="none" stroke="#C6A36C" stroke-width="1.5" opacity=".75"/>
+  <path d="M37.3 16.5c-7.8 2.2-12.6 9.5-10.5 17.1 2.2 7.8 9.7 12.1 17.2 9.7-2.4 3-6.1 5-10.4 5-7.3 0-13.3-5.9-13.3-13.3 0-8.9 8.5-16 17-18.5Z" fill="#F3E4CB"/>
+  <path d="m44.6 16.8 1.2 3.4 3.4 1.2-3.4 1.2-1.2 3.4-1.2-3.4-3.4-1.2 3.4-1.2 1.2-3.4Z" fill="#C6A36C"/>
+  <circle cx="18" cy="16" r="1.4" fill="#C6A36C"/>
+</svg>
